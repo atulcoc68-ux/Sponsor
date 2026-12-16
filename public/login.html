@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | CampusSponsor</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script src="/js/app.js" defer></script>
+    <script src="/js/pages/login.js" defer></script>
+  </head>
+  <body class="login-page">
+    <header class="site-header">
+      <div data-nav></div>
+    </header>
+    <main class="page-shell">
+      <section class="hero">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow">Sign in</span>
+            <h1>Pick up the conversation where you left it.</h1>
+            <p>Access dashboards, collaboration threads, event requests, and admin reviews from one place.</p>
+          </div>
+          <div class="hero-aside">
+            <strong>Access for all roles</strong>
+            <p class="small muted">Club, company, and admin sessions all use the same login endpoint and role-aware experience.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section auth-section">
+        <div class="form-card auth-card auth-card-centered">
+          <h2 class="section-title">Login</h2>
+          <form id="loginForm" class="form-grid">
+            <div class="field full">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="field full">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" required />
+            </div>
+            <div class="field full">
+              <button class="button" type="submit">Login</button>
+            </div>
+          </form>
+          <div id="loginNotice" class="notice"></div>
+          <p class="small muted auth-helper">Need an account? <a href="/register.html">Create one here.</a></p>
+        </div>
+      </section>
+    </main>
+    <script src="/js/chatbot-widget.js"></script>
+  </body>
+</html>
+
+

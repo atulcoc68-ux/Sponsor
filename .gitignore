@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.venv/
+.venv-1/
+__pycache__/
+uploads/
+mysql-data/
+server-out.log
+server-err.log
+mysql-out.log
+mysql-err.log
+npm-debug.log*
