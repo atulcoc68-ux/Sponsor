@@ -1,6 +1,6 @@
 # CampusSponsor
 
-CampusSponsor is a full-stack college event sponsorship platform that connects student clubs with companies. Clubs publish events and sponsorship tiers, admins moderate submissions, and companies browse opportunities and negotiate collaborations.
+CampusSponsor is a full-stack campus sponsorship platform that connects student clubs with companies. Clubs publish events and sponsorship tiers, admins moderate submissions, and companies browse opportunities and negotiate collaborations.
 
 ## Project report
 
